@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #e4c2c2;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    background: #f5eaea;
+    margin: 30px auto;
+    padding: 40px;
+    border-radius: 22px;
+    
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 18px;
+    border: 2px solid rgb(130, 130, 130); 
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.task-line {
+    flex: 1;
+    height: 30px;
+    border: none;
+    border-bottom: 1.5px dashed #d2d2d2;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+}
+
+.note {
+    flex: 1;
+    background: #ffffff;
+    padding: 5px;
+    border-radius: 14px;
+    border: 2px solid rgb(130, 130, 130);
+}
+
+.note textarea {
+    width: 100%;
+    height: 50px;
+    border: none;
+    background: transparent;
+    outline: none;
+    resize: none;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.pink {
+    background: #f4a4b7;
+    color: white;
+}
+
+.lightpink {
+    background: #e9b3c3;
+    color: rgb(228, 118, 118);
+}
+
+.bottom-buttons {
+    margin-top: 35px;
+    text-align: right;
+}
